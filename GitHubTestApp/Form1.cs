@@ -17,5 +17,10 @@ namespace GitHubTestApp
             InitializeComponent();
             this.Text = "adsfafd";
         }
+
+        public bool testSub()
+        {
+            return true;
+        }
     }
 }
